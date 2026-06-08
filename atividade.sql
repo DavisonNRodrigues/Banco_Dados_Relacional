@@ -15,4 +15,4 @@ create table grupos(
 create table usuario_grupos(
     id_usuarios int auto_increment foreign key,
     id_grupos int auto_increment foreign key,
-)
+);
